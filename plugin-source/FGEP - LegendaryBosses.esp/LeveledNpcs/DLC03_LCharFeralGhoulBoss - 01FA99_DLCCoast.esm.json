@@ -1,0 +1,23 @@
+{
+  "FormKey": "01FA99:DLCCoast.esm",
+  "EditorID": "DLC03_LCharFeralGhoulBoss",
+  "Flags": [
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000001:FGEP - LegendaryBosses.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000005:FGEP - LegendaryBosses.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

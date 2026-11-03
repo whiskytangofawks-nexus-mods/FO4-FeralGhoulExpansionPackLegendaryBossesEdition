@@ -1,0 +1,96 @@
+{
+  "FormKey": "0EC6C9:[ARRETH] FGEP-DE.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "fgep_NPCExploder02",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn",
+    "AutoCalcStats",
+    "0x100"
+  ],
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 1.2
+  },
+  "CalcMinLevel": 32,
+  "CalcMaxLevel": 42,
+  "DispositionBase": 35,
+  "Factions": [
+    {
+      "Faction": "077C6C:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "0BDFE4:[ARRETH] FGEP-DE.esp",
+  "Voice": "0193A7:[ARRETH] FGEP-DE.esp",
+  "Race": "011264:[ARRETH] FGEP-DE.esp",
+  "Skin": "0EC6CC:[ARRETH] FGEP-DE.esp",
+  "AttackRace": "011264:[ARRETH] FGEP-DE.esp",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0E1A4B:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "1FE6B0:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Brave",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "Packages": [
+    "01126A:[ARRETH] FGEP-DE.esp"
+  ],
+  "Keywords": [
+    "02CB97:Fallout4.esm",
+    "1CF26C:Fallout4.esm"
+  ],
+  "Class": "123E16:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Feral Exploder"
+  },
+  "CalculatedHealth": 100,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "CombatStyle": "10C64E:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.3333,
+    "Muscular": 0.3333,
+    "Fat": 0.3333
+  },
+  "SoundLevel": "Normal",
+  "Sounds": [
+    {
+      "Sound": "0193A6:[ARRETH] FGEP-DE.esp"
+    }
+  ],
+  "SoundsFinalize": "0x00",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

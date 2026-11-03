@@ -1,0 +1,7 @@
+*
+!/.gitignore
+!/.gitattributes
+!/build.json
+!/plugin-source/
+!/plugin-source/**
+!/Feral\ Ghoul\ Expansion\ Pack\ -\ Legendary\ Bosses\ Edition.manifest.json

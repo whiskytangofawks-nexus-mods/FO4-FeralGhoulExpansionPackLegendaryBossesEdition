@@ -1,0 +1,63 @@
+{
+  "FormKey": "000002:FGEP - LegendaryBosses.esp",
+  "EditorID": "LCharFeralGhoulLegendary_vanilla",
+  "FormVersion": 130,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0758AD:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 9,
+        "Reference": "165561:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 15,
+        "Reference": "165562:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 22,
+        "Reference": "165563:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 32,
+        "Reference": "165564:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 42,
+        "Reference": "165565:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 52,
+        "Reference": "165566:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 62,
+        "Reference": "1BCE9E:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "FormKey": "0BDFDE:[ARRETH] FGEP-DE.esp",
+  "EditorID": "fgep_co_bilegrenade",
+  "Components": [
+    {
+      "Component": "0EEBED:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "0B1550:[ARRETH] FGEP-DE.esp",
+      "Count": 3
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "WorkbenchKeyword": "102158:Fallout4.esm",
+  "Categories": [
+    "0BDFDD:[ARRETH] FGEP-DE.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 3
+    }
+  ]
+}

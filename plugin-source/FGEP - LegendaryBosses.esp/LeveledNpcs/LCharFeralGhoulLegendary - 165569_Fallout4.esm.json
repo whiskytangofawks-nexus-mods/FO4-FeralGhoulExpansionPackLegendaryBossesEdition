@@ -1,0 +1,21 @@
+{
+  "FormKey": "165569:Fallout4.esm",
+  "EditorID": "LCharFeralGhoulLegendary",
+  "FormVersion": 130,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000001:FGEP - LegendaryBosses.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000002:FGEP - LegendaryBosses.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "FormKey": "01214F:[ARRETH] FGEP-DE.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "fgeP_NPCGoliathArmored",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn",
+    "AutoCalcStats",
+    "0x100"
+  ],
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 1.2
+  },
+  "CalcMinLevel": 68,
+  "CalcMaxLevel": 78,
+  "DispositionBase": 35,
+  "Factions": [
+    {
+      "Faction": "077C6C:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "22D0F3:Fallout4.esm",
+  "Voice": "01659A:[ARRETH] FGEP-DE.esp",
+  "Race": "01214C:[ARRETH] FGEP-DE.esp",
+  "ActorEffect": [
+    "1FE6AE:Fallout4.esm"
+  ],
+  "Skin": "01214E:[ARRETH] FGEP-DE.esp",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "1504FA:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "1FE6B0:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "0053FF:[ARRETH] FGEP-DE.esp",
+        "Count": 1
+      }
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "Packages": [
+    "0611FE:[ARRETH] FGEP-DE.esp"
+  ],
+  "Keywords": [
+    "05BA48:Fallout4.esm",
+    "06B4F2:Fallout4.esm",
+    "0F23C5:Fallout4.esm",
+    "1C5020:Fallout4.esm",
+    "1CF26C:Fallout4.esm",
+    "2049E5:Fallout4.esm",
+    "2243AA:Fallout4.esm",
+    "2243AB:Fallout4.esm"
+  ],
+  "Class": "123E16:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Armored Feral Goliath"
+  },
+  "CalculatedHealth": 750,
+  "GearedUpWeapons": 1,
+  "CombatStyle": "09990E:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.3333,
+    "Muscular": 0.3333,
+    "Fat": 0.3333
+  },
+  "Sounds": [
+    {
+      "Sound": "0655A9:[ARRETH] FGEP-DE.esp"
+    }
+  ],
+  "SoundsFinalize": "0x00",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#F7EFEE",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

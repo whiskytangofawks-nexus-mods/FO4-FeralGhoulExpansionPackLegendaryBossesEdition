@@ -1,0 +1,12 @@
+{
+  "FormKey": "0053FE:[ARRETH] FGEP-DE.esp",
+  "EditorID": "fgepLLInject_NormalRarity",
+  "Data": {
+    "Flags": [
+      "RunOnce"
+    ],
+    "Unused": 160
+  },
+  "UnusedConditions": [],
+  "Aliases": []
+}

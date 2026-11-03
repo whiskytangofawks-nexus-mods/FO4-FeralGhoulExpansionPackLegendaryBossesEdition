@@ -1,0 +1,116 @@
+{
+  "FormKey": "000F9C:[ARRETH] FGEP-DE.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "fgep_NPCSpitter",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn",
+    "AutoCalcStats",
+    "0x100"
+  ],
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 1.2
+  },
+  "CalcMinLevel": 20,
+  "CalcMaxLevel": 30,
+  "DispositionBase": 35,
+  "Factions": [
+    {
+      "Faction": "077C6C:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "0BDFE3:[ARRETH] FGEP-DE.esp",
+  "Race": "000F99:[ARRETH] FGEP-DE.esp",
+  "AttackRace": "000F99:[ARRETH] FGEP-DE.esp",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0E1A4B:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "1FE6B0:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002D4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 50.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "001ECF:[ARRETH] FGEP-DE.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "001ED0:[ARRETH] FGEP-DE.esp",
+        "Count": 1
+      }
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "AggroRadiusBehaviorEnabled": true,
+  "AggroRadiusWarn": 600,
+  "AggroRadiusWarnOrAttack": 600,
+  "AggroRadiusAttack": 600,
+  "Packages": [
+    "004C7C:[ARRETH] FGEP-DE.esp"
+  ],
+  "Keywords": [
+    "1C5020:Fallout4.esm",
+    "1CF26C:Fallout4.esm",
+    "237E2F:Fallout4.esm",
+    "23954F:Fallout4.esm",
+    "248D2D:Fallout4.esm",
+    "06B4F2:Fallout4.esm"
+  ],
+  "Class": "123E16:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Feral Spitter"
+  },
+  "CalculatedHealth": 100,
+  "GearedUpWeapons": 1,
+  "CombatStyle": "03183B:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.3333,
+    "Muscular": 0.3333,
+    "Fat": 0.3333
+  },
+  "SoundLevel": "Normal",
+  "Sounds": [
+    {
+      "Sound": "098174:Fallout4.esm"
+    }
+  ],
+  "SoundsFinalize": "0x01",
+  "DefaultOutfit": "002E06:[ARRETH] FGEP-DE.esp",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

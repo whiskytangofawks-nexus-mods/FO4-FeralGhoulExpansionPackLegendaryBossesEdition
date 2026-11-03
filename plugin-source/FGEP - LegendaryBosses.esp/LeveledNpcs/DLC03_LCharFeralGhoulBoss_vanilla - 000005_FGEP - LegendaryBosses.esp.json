@@ -1,0 +1,121 @@
+{
+  "FormKey": "000005:FGEP - LegendaryBosses.esp",
+  "EditorID": "DLC03_LCharFeralGhoulBoss_vanilla",
+  "Flags": [
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "11669D:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 5,
+        "Reference": "07EAFA:[ARRETH] FGEP-DE.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 9,
+        "Reference": "01C85F:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 12,
+        "Reference": "15A2B1:[ARRETH] FGEP-DE.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 15,
+        "Reference": "07ED09:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 18,
+        "Reference": "000F9C:[ARRETH] FGEP-DE.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 22,
+        "Reference": "07ED08:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 27,
+        "Reference": "0EC6C9:[ARRETH] FGEP-DE.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 32,
+        "Reference": "11669E:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 37,
+        "Reference": "00634F:[ARRETH] FGEP-DE.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 42,
+        "Reference": "07ED07:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 47,
+        "Reference": "06DCB4:[ARRETH] FGEP-DE.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 52,
+        "Reference": "1166A0:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 57,
+        "Reference": "0053FB:[ARRETH] FGEP-DE.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 62,
+        "Reference": "01214F:[ARRETH] FGEP-DE.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 67,
+        "Reference": "01AA42:[ARRETH] FGEP-DE.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

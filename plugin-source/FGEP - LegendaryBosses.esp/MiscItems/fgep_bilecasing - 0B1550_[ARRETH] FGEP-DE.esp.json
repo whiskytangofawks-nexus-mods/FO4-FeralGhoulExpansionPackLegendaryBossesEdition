@@ -1,0 +1,25 @@
+{
+  "FormKey": "0B1550:[ARRETH] FGEP-DE.esp",
+  "EditorID": "fgep_bilecasing",
+  "ObjectBounds": {
+    "First": "-6, -7, 0",
+    "Second": "6, 6, 26"
+  },
+  "PreviewTransform": "0276A6:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Feral Bile"
+  },
+  "Model": {
+    "File": "BLOTMeshes\\fgep\\feral_bile.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Value": 3,
+  "Weight": 1.1,
+  "Components": [
+    {
+      "Component": "01FAB3:Fallout4.esm",
+      "Count": 1
+    }
+  ]
+}
