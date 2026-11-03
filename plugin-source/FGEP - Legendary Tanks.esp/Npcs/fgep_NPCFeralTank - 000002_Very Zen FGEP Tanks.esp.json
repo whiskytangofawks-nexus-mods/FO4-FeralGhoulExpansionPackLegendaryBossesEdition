@@ -1,0 +1,119 @@
+{
+  "FormKey": "000002:Very Zen FGEP Tanks.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "fgep_NPCFeralTank",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-56, -24, 0",
+    "Second": "56, 65, 313"
+  },
+  "Flags": [
+    "Respawn",
+    "AutoCalcStats",
+    "0x100"
+  ],
+  "XpValueOffset": 15,
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 1.15
+  },
+  "CalcMinLevel": 10,
+  "CalcMaxLevel": 75,
+  "DispositionBase": 35,
+  "Factions": [
+    {
+      "Faction": "077C6C:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "22D0F3:Fallout4.esm",
+  "Voice": "000006:Very Zen FGEP Tanks.esp",
+  "Race": "000001:Very Zen FGEP Tanks.esp",
+  "AttackRace": "000001:Very Zen FGEP Tanks.esp",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "1504FA:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "1FE6B0:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 200.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 20.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 200.0
+    },
+    {
+      "ActorValue": "0002E5:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "000310:Fallout4.esm",
+      "Value": 90.0
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "Packages": [
+    "000005:Very Zen FGEP Tanks.esp"
+  ],
+  "Keywords": [
+    "23954F:Fallout4.esm",
+    "1CF26C:Fallout4.esm",
+    "06B4F2:Fallout4.esm"
+  ],
+  "Class": "123E16:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Feral Tank"
+  },
+  "CalculatedHealth": 845,
+  "GearedUpWeapons": 1,
+  "CombatStyle": "09990E:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.7,
+  "NAM7": 0.0,
+  "HeightMax": 0.81,
+  "Weight": {
+    "Thin": 0.3333,
+    "Muscular": 0.3333,
+    "Fat": 0.3333
+  },
+  "Sounds": [
+    {
+      "Sound": "000027:Very Zen FGEP Tanks.esp"
+    }
+  ],
+  "SoundsFinalize": "0x00",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}
