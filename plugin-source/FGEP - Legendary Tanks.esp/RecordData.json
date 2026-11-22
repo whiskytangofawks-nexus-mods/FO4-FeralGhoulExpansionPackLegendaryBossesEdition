@@ -1,0 +1,20 @@
+{
+  "ModKey": "FGEP - Legendary Tanks.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Author": "",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "Very Zen FGEP Tanks.esp",
+        "FileSize": 0
+      }
+    ]
+  }
+}
