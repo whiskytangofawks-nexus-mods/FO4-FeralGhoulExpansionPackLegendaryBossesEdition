@@ -85,7 +85,7 @@ jobs:
           file_id: ${{ env.file_id }}
           filename: ${{ env.zip }}
           display_name: ${{ env.name }}
-          description: ${{ env.description }}
+          description: "Legendary Bosses, with an installer for its patch. The requirements list the mods of every option: the Legendary Tanks patch alone needs Very Zen Tanks Distribution, and the installer offers it only when that mod is active."
           primary_mod_manager_download: ${{ env.primary }}
           version: ${{ env.version }}
           changelog: ${{ github.event.release.body }}
