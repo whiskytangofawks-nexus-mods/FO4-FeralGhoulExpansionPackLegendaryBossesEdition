@@ -1,3 +1,6 @@
 {"version":1,"steps":[
-{"compile":["FGEP - LegendaryBosses.esp","FGEP - Legendary Tanks.esp"]}
+{"compile":["FGEP - LegendaryBosses.esp","FGEP - Legendary Tanks.esp"]},
+{"copy":["fomod"]},
+{"command":["zip","-q","-r","-X","-FS","${source}/release.zip","."]},
+{"fomod":true}
 ]}
